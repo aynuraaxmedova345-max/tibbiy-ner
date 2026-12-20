@@ -1,0 +1,66 @@
+{
+  "documents": 1056,
+  "words": 500077,
+  "bytes": 4436639,
+  "changed_documents": 1002,
+  "entities": {
+    "DISEASE": 8180,
+    "ANATOMY": 7548,
+    "SYMPTOM": 2368,
+    "PROCEDURE": 1189,
+    "MEDICINE": 1569,
+    "TEST": 617
+  },
+  "audit": {
+    "source_rows": 221845,
+    "candidate_rows": 2857,
+    "reference_sections": 2385,
+    "inline_citations": 35,
+    "urls": 83,
+    "html_tags": 44,
+    "manual_exclusions": 2,
+    "exact_duplicates": 2
+  },
+  "topics": {
+    "asab_va_ruhiy_salomatlik": {
+      "documents": 67,
+      "words": 42445
+    },
+    "dori_va_davolash": {
+      "documents": 82,
+      "words": 39309
+    },
+    "hazm_va_endokrinologiya": {
+      "documents": 138,
+      "words": 75770
+    },
+    "jarrohlik_va_diagnostika": {
+      "documents": 79,
+      "words": 51075
+    },
+    "nafas_olish": {
+      "documents": 50,
+      "words": 18201
+    },
+    "onkologiya": {
+      "documents": 53,
+      "words": 35226
+    },
+    "teri_kasalliklari": {
+      "documents": 24,
+      "words": 7635
+    },
+    "umumiy_tibbiyot": {
+      "documents": 56,
+      "words": 18916
+    },
+    "yuqumli_kasalliklar": {
+      "documents": 396,
+      "words": 144423
+    },
+    "yurak_qon_tomir": {
+      "documents": 111,
+      "words": 67077
+    }
+  }
+}
