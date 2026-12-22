@@ -1,0 +1,2088 @@
+{
+ "records": [
+  {
+   "pilot_no": 0,
+   "id": "uzwiki-742501",
+   "topic": "asab_va_ruhiy_salomatlik",
+   "excerpt_start": 372,
+   "excerpt_end": 765,
+   "excerpt": "Iroda faoliyatining pasayishining uncha ogʻir boʻlmagan holati gipobuliya hisoblanadi. Abuliya motivatsiyaning pasayish darajasi boʻyicha apatiyaning yengilroq holati va akinetik mutizmning anchayin ogʻir holati oʻrtasida joylashgan. Abuliyaning harakatsizlik bilan birga kelishi abulik-akinetik sindrom va apatiya bilan kelishi esa - apatiko-abulik, shuningdek, apato- abulik deb ham ataladi.",
+   "entities_manual": [
+    {
+     "start": 435,
+     "end": 445,
+     "label": "SYMPTOM",
+     "text": "gipobuliya"
+    },
+    {
+     "start": 459,
+     "end": 466,
+     "label": "SYMPTOM",
+     "text": "Abuliya"
+    },
+    {
+     "start": 510,
+     "end": 521,
+     "label": "SYMPTOM",
+     "text": "apatiyaning"
+    },
+    {
+     "start": 542,
+     "end": 561,
+     "label": "SYMPTOM",
+     "text": "akinetik mutizmning"
+    },
+    {
+     "start": 606,
+     "end": 617,
+     "label": "SYMPTOM",
+     "text": "Abuliyaning"
+    },
+    {
+     "start": 618,
+     "end": 631,
+     "label": "SYMPTOM",
+     "text": "harakatsizlik"
+    },
+    {
+     "start": 652,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "abulik-akinetik sindrom"
+    },
+    {
+     "start": 679,
+     "end": 686,
+     "label": "SYMPTOM",
+     "text": "apatiya"
+    },
+    {
+     "start": 707,
+     "end": 721,
+     "label": "DISEASE",
+     "text": "apatiko-abulik"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 435,
+     "end": 445,
+     "label": "SYMPTOM",
+     "text": "gipobuliya"
+    },
+    {
+     "start": 459,
+     "end": 466,
+     "label": "SYMPTOM",
+     "text": "Abuliya"
+    },
+    {
+     "start": 510,
+     "end": 521,
+     "label": "SYMPTOM",
+     "text": "apatiyaning"
+    },
+    {
+     "start": 542,
+     "end": 561,
+     "label": "SYMPTOM",
+     "text": "akinetik mutizmning"
+    },
+    {
+     "start": 606,
+     "end": 617,
+     "label": "SYMPTOM",
+     "text": "Abuliyaning"
+    },
+    {
+     "start": 618,
+     "end": 631,
+     "label": "SYMPTOM",
+     "text": "harakatsizlik"
+    },
+    {
+     "start": 652,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "abulik-akinetik sindrom"
+    },
+    {
+     "start": 679,
+     "end": 686,
+     "label": "SYMPTOM",
+     "text": "apatiya"
+    }
+   ]
+  },
+  {
+   "pilot_no": 1,
+   "id": "uzwiki-827874",
+   "topic": "asab_va_ruhiy_salomatlik",
+   "excerpt_start": 2116,
+   "excerpt_end": 2573,
+   "excerpt": "1) autizmning shizofreniya tuzilishida ajralib turadigan endogen jarayonini izolyatsiya qilish;\n2) atipik autizmni turli nozologik tabiatdagi kasalliklarda sindrom sifatida ajratish.\n\nSimashkovaning dissertatsiyasiga koʻra N.DA. bolalik davridagi atipik autizm haqida, u turli kasalliklar tarkibida autizmning eng ogʻir psixotik shakllarining koʻpchiligini oʻz ichiga oladi: xavfli bolalik shizofreniyasi, Rett sindromi, Daun sindromi, Martin-Bell sindromi.",
+   "entities_manual": [
+    {
+     "start": 2119,
+     "end": 2129,
+     "label": "DISEASE",
+     "text": "autizmning"
+    },
+    {
+     "start": 2130,
+     "end": 2142,
+     "label": "DISEASE",
+     "text": "shizofreniya"
+    },
+    {
+     "start": 2215,
+     "end": 2230,
+     "label": "DISEASE",
+     "text": "atipik autizmni"
+    },
+    {
+     "start": 2363,
+     "end": 2376,
+     "label": "DISEASE",
+     "text": "atipik autizm"
+    },
+    {
+     "start": 2415,
+     "end": 2425,
+     "label": "DISEASE",
+     "text": "autizmning"
+    },
+    {
+     "start": 2498,
+     "end": 2520,
+     "label": "DISEASE",
+     "text": "bolalik shizofreniyasi"
+    },
+    {
+     "start": 2522,
+     "end": 2535,
+     "label": "DISEASE",
+     "text": "Rett sindromi"
+    },
+    {
+     "start": 2537,
+     "end": 2550,
+     "label": "DISEASE",
+     "text": "Daun sindromi"
+    },
+    {
+     "start": 2552,
+     "end": 2572,
+     "label": "DISEASE",
+     "text": "Martin-Bell sindromi"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 2119,
+     "end": 2129,
+     "label": "DISEASE",
+     "text": "autizmning"
+    },
+    {
+     "start": 2130,
+     "end": 2142,
+     "label": "DISEASE",
+     "text": "shizofreniya"
+    },
+    {
+     "start": 2215,
+     "end": 2230,
+     "label": "DISEASE",
+     "text": "atipik autizmni"
+    },
+    {
+     "start": 2363,
+     "end": 2376,
+     "label": "DISEASE",
+     "text": "atipik autizm"
+    },
+    {
+     "start": 2415,
+     "end": 2425,
+     "label": "DISEASE",
+     "text": "autizmning"
+    },
+    {
+     "start": 2506,
+     "end": 2520,
+     "label": "DISEASE",
+     "text": "shizofreniyasi"
+    },
+    {
+     "start": 2522,
+     "end": 2535,
+     "label": "DISEASE",
+     "text": "Rett sindromi"
+    },
+    {
+     "start": 2537,
+     "end": 2550,
+     "label": "DISEASE",
+     "text": "Daun sindromi"
+    },
+    {
+     "start": 2552,
+     "end": 2572,
+     "label": "DISEASE",
+     "text": "Martin-Bell sindromi"
+    }
+   ]
+  },
+  {
+   "pilot_no": 2,
+   "id": "uzwiki-551989",
+   "topic": "dori_va_davolash",
+   "excerpt_start": 657,
+   "excerpt_end": 948,
+   "excerpt": "Tabiiy P.ga benzilpenitsillinning natriyli va kaliyli tuzi, bitsilin -1, -3, -5 va fenoksimetilpenitsillinlar ki-radi. P. molekulasining asosiy qismini 6-aminopenitsillin kislota tashkil qilib, bu betalaktam va tiazolin halqalaridan tashkil topgan murakkab geterotsiklik birikma hisoblanadi.",
+   "entities_manual": [
+    {
+     "start": 664,
+     "end": 668,
+     "label": "MEDICINE",
+     "text": "P.ga"
+    },
+    {
+     "start": 669,
+     "end": 690,
+     "label": "MEDICINE",
+     "text": "benzilpenitsillinning"
+    },
+    {
+     "start": 717,
+     "end": 725,
+     "label": "MEDICINE",
+     "text": "bitsilin"
+    },
+    {
+     "start": 740,
+     "end": 766,
+     "label": "MEDICINE",
+     "text": "fenoksimetilpenitsillinlar"
+    },
+    {
+     "start": 776,
+     "end": 778,
+     "label": "MEDICINE",
+     "text": "P."
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 669,
+     "end": 690,
+     "label": "MEDICINE",
+     "text": "benzilpenitsillinning"
+    },
+    {
+     "start": 717,
+     "end": 725,
+     "label": "MEDICINE",
+     "text": "bitsilin"
+    },
+    {
+     "start": 740,
+     "end": 766,
+     "label": "MEDICINE",
+     "text": "fenoksimetilpenitsillinlar"
+    }
+   ]
+  },
+  {
+   "pilot_no": 3,
+   "id": "uzwiki-427113",
+   "topic": "dori_va_davolash",
+   "excerpt_start": 574,
+   "excerpt_end": 927,
+   "excerpt": "Atropin optik jihatdan harakatsiz: fiziologik faol levorotatoriya va fiziologik faol bo'lmagan dekstrorotatsion izomerlar aralashmasi. Leyvorotator izomeriga giotsiamin deyiladi va atropindan 2 baravar faolroq. O'simliklarda uchraydigan tabiiy alkaloid bu giotsiamin; alkaloidni kimyoviy izolatsiyasi bilan u asosan rasemik shaklga - atropinga aylanadi.",
+   "entities_manual": [
+    {
+     "start": 574,
+     "end": 581,
+     "label": "MEDICINE",
+     "text": "Atropin"
+    },
+    {
+     "start": 732,
+     "end": 742,
+     "label": "MEDICINE",
+     "text": "giotsiamin"
+    },
+    {
+     "start": 755,
+     "end": 765,
+     "label": "MEDICINE",
+     "text": "atropindan"
+    },
+    {
+     "start": 830,
+     "end": 840,
+     "label": "MEDICINE",
+     "text": "giotsiamin"
+    },
+    {
+     "start": 908,
+     "end": 917,
+     "label": "MEDICINE",
+     "text": "atropinga"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 574,
+     "end": 581,
+     "label": "MEDICINE",
+     "text": "Atropin"
+    },
+    {
+     "start": 732,
+     "end": 742,
+     "label": "MEDICINE",
+     "text": "giotsiamin"
+    },
+    {
+     "start": 755,
+     "end": 765,
+     "label": "MEDICINE",
+     "text": "atropindan"
+    },
+    {
+     "start": 830,
+     "end": 840,
+     "label": "MEDICINE",
+     "text": "giotsiamin"
+    },
+    {
+     "start": 908,
+     "end": 917,
+     "label": "MEDICINE",
+     "text": "atropinga"
+    }
+   ]
+  },
+  {
+   "pilot_no": 4,
+   "id": "uzwiki-731454",
+   "topic": "hazm_va_endokrinologiya",
+   "excerpt_start": 393,
+   "excerpt_end": 717,
+   "excerpt": "Qarshilik insulin ta'siridan biriga boshqalardan mustaqil ravishda ham, murakkab shaklda ham rivojlanishi mumkin.\n\nInsulin qarshiligining klinik sindromi (sindrom X) insulinga bog'liq glyukoza iste'moli, semizlik, dislipidemiya, buzilgan glyukoza bardoshlik va 2-tip qandli diabetga qarshilikning kombinatsiyasi hisoblanadi.",
+   "entities_manual": [
+    {
+     "start": 508,
+     "end": 546,
+     "label": "DISEASE",
+     "text": "Insulin qarshiligining klinik sindromi"
+    },
+    {
+     "start": 548,
+     "end": 557,
+     "label": "DISEASE",
+     "text": "sindrom X"
+    },
+    {
+     "start": 597,
+     "end": 605,
+     "label": "DISEASE",
+     "text": "semizlik"
+    },
+    {
+     "start": 607,
+     "end": 620,
+     "label": "DISEASE",
+     "text": "dislipidemiya"
+    },
+    {
+     "start": 622,
+     "end": 650,
+     "label": "DISEASE",
+     "text": "buzilgan glyukoza bardoshlik"
+    },
+    {
+     "start": 654,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "2-tip qandli diabetga"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 508,
+     "end": 530,
+     "label": "DISEASE",
+     "text": "Insulin qarshiligining"
+    },
+    {
+     "start": 548,
+     "end": 557,
+     "label": "DISEASE",
+     "text": "sindrom X"
+    },
+    {
+     "start": 597,
+     "end": 605,
+     "label": "DISEASE",
+     "text": "semizlik"
+    },
+    {
+     "start": 607,
+     "end": 620,
+     "label": "DISEASE",
+     "text": "dislipidemiya"
+    },
+    {
+     "start": 654,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "2-tip qandli diabetga"
+    }
+   ]
+  },
+  {
+   "pilot_no": 5,
+   "id": "uzwiki-805560",
+   "topic": "hazm_va_endokrinologiya",
+   "excerpt_start": 222,
+   "excerpt_end": 554,
+   "excerpt": "Uning gistologiyasi tekshirib koʻrilganda odatda adenokarsinoma ekanligi aniqlanadi.\n\nBu saratonning rivojlanishida adenomatoz polipoz (FAP), Gardner sindromi, Linch sindromi, Muir-Torre sindromi, celiac kasalligi, Peutz-Jeghers sindromi, Kron kasalligi, yuvenil polipozi sindromi kabi simptom va kasalliklar xavf omili hisoblanadi.",
+   "entities_manual": [
+    {
+     "start": 228,
+     "end": 241,
+     "label": "TEST",
+     "text": "gistologiyasi"
+    },
+    {
+     "start": 271,
+     "end": 285,
+     "label": "DISEASE",
+     "text": "adenokarsinoma"
+    },
+    {
+     "start": 311,
+     "end": 322,
+     "label": "DISEASE",
+     "text": "saratonning"
+    },
+    {
+     "start": 338,
+     "end": 356,
+     "label": "DISEASE",
+     "text": "adenomatoz polipoz"
+    },
+    {
+     "start": 358,
+     "end": 361,
+     "label": "DISEASE",
+     "text": "FAP"
+    },
+    {
+     "start": 364,
+     "end": 380,
+     "label": "DISEASE",
+     "text": "Gardner sindromi"
+    },
+    {
+     "start": 382,
+     "end": 396,
+     "label": "DISEASE",
+     "text": "Linch sindromi"
+    },
+    {
+     "start": 398,
+     "end": 417,
+     "label": "DISEASE",
+     "text": "Muir-Torre sindromi"
+    },
+    {
+     "start": 419,
+     "end": 435,
+     "label": "DISEASE",
+     "text": "celiac kasalligi"
+    },
+    {
+     "start": 437,
+     "end": 459,
+     "label": "DISEASE",
+     "text": "Peutz-Jeghers sindromi"
+    },
+    {
+     "start": 461,
+     "end": 475,
+     "label": "DISEASE",
+     "text": "Kron kasalligi"
+    },
+    {
+     "start": 477,
+     "end": 502,
+     "label": "DISEASE",
+     "text": "yuvenil polipozi sindromi"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 228,
+     "end": 241,
+     "label": "TEST",
+     "text": "gistologiyasi"
+    },
+    {
+     "start": 271,
+     "end": 285,
+     "label": "DISEASE",
+     "text": "adenokarsinoma"
+    },
+    {
+     "start": 311,
+     "end": 322,
+     "label": "DISEASE",
+     "text": "saratonning"
+    },
+    {
+     "start": 338,
+     "end": 356,
+     "label": "DISEASE",
+     "text": "adenomatoz polipoz"
+    },
+    {
+     "start": 358,
+     "end": 361,
+     "label": "DISEASE",
+     "text": "FAP"
+    },
+    {
+     "start": 364,
+     "end": 380,
+     "label": "DISEASE",
+     "text": "Gardner sindromi"
+    },
+    {
+     "start": 382,
+     "end": 396,
+     "label": "DISEASE",
+     "text": "Linch sindromi"
+    },
+    {
+     "start": 398,
+     "end": 417,
+     "label": "DISEASE",
+     "text": "Muir-Torre sindromi"
+    },
+    {
+     "start": 419,
+     "end": 435,
+     "label": "DISEASE",
+     "text": "celiac kasalligi"
+    },
+    {
+     "start": 437,
+     "end": 459,
+     "label": "DISEASE",
+     "text": "Peutz-Jeghers sindromi"
+    },
+    {
+     "start": 461,
+     "end": 475,
+     "label": "DISEASE",
+     "text": "Kron kasalligi"
+    },
+    {
+     "start": 477,
+     "end": 502,
+     "label": "DISEASE",
+     "text": "yuvenil polipozi sindromi"
+    }
+   ]
+  },
+  {
+   "pilot_no": 6,
+   "id": "uzwiki-511099",
+   "topic": "jarrohlik_va_diagnostika",
+   "excerpt_start": 663,
+   "excerpt_end": 1004,
+   "excerpt": "Kompyuter tomografiyasi (odatda kompyuter tomografiyasi deb qisqartiriladi; ilgari aksial kompyuterli tomografiya yoki AKT skanerlash deb ataladi) tananing batafsil ichki tasvirlarini olish uchun ishlatiladigan tibbiy tasvirlash usulidir. Kompyuter tomografiyasini oʻtkazadigan xodimlarga radiograflar yoki radiologiya texnologlari deyiladi.",
+   "entities_manual": [
+    {
+     "start": 663,
+     "end": 686,
+     "label": "TEST",
+     "text": "Kompyuter tomografiyasi"
+    },
+    {
+     "start": 695,
+     "end": 718,
+     "label": "TEST",
+     "text": "kompyuter tomografiyasi"
+    },
+    {
+     "start": 746,
+     "end": 776,
+     "label": "TEST",
+     "text": "aksial kompyuterli tomografiya"
+    },
+    {
+     "start": 782,
+     "end": 796,
+     "label": "TEST",
+     "text": "AKT skanerlash"
+    },
+    {
+     "start": 902,
+     "end": 927,
+     "label": "TEST",
+     "text": "Kompyuter tomografiyasini"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 663,
+     "end": 686,
+     "label": "TEST",
+     "text": "Kompyuter tomografiyasi"
+    },
+    {
+     "start": 695,
+     "end": 718,
+     "label": "TEST",
+     "text": "kompyuter tomografiyasi"
+    },
+    {
+     "start": 746,
+     "end": 776,
+     "label": "TEST",
+     "text": "aksial kompyuterli tomografiya"
+    },
+    {
+     "start": 782,
+     "end": 785,
+     "label": "TEST",
+     "text": "AKT"
+    },
+    {
+     "start": 902,
+     "end": 927,
+     "label": "TEST",
+     "text": "Kompyuter tomografiyasini"
+    }
+   ]
+  },
+  {
+   "pilot_no": 7,
+   "id": "uzwiki-948821",
+   "topic": "jarrohlik_va_diagnostika",
+   "excerpt_start": 4170,
+   "excerpt_end": 4503,
+   "excerpt": "oʻpka emboliyasi yoki Jenevada klinik tekshirishning past balli oʻpka emboliyasini istisno qilishi mumkin.\n\nBuyrak arteriyalari\n\nYuqori qon bosimi boʻlgan va buyrak kasalliklariga shubha qilingan bemorlarda buyrak arteriyalarida (buyrak bilan taʼminlaydigan) qon oqimini vizualizatsiya qilish KTA yordamida amalga oshirilishi mumkin.",
+   "entities_manual": [
+    {
+     "start": 4170,
+     "end": 4186,
+     "label": "DISEASE",
+     "text": "oʻpka emboliyasi"
+    },
+    {
+     "start": 4234,
+     "end": 4252,
+     "label": "DISEASE",
+     "text": "oʻpka emboliyasini"
+    },
+    {
+     "start": 4278,
+     "end": 4297,
+     "label": "ANATOMY",
+     "text": "Buyrak arteriyalari"
+    },
+    {
+     "start": 4299,
+     "end": 4316,
+     "label": "SYMPTOM",
+     "text": "Yuqori qon bosimi"
+    },
+    {
+     "start": 4328,
+     "end": 4349,
+     "label": "DISEASE",
+     "text": "buyrak kasalliklariga"
+    },
+    {
+     "start": 4377,
+     "end": 4398,
+     "label": "ANATOMY",
+     "text": "buyrak arteriyalarida"
+    },
+    {
+     "start": 4400,
+     "end": 4406,
+     "label": "ANATOMY",
+     "text": "buyrak"
+    },
+    {
+     "start": 4463,
+     "end": 4466,
+     "label": "TEST",
+     "text": "KTA"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 4170,
+     "end": 4186,
+     "label": "DISEASE",
+     "text": "oʻpka emboliyasi"
+    },
+    {
+     "start": 4234,
+     "end": 4252,
+     "label": "DISEASE",
+     "text": "oʻpka emboliyasini"
+    },
+    {
+     "start": 4278,
+     "end": 4297,
+     "label": "ANATOMY",
+     "text": "Buyrak arteriyalari"
+    },
+    {
+     "start": 4299,
+     "end": 4316,
+     "label": "SYMPTOM",
+     "text": "Yuqori qon bosimi"
+    },
+    {
+     "start": 4328,
+     "end": 4349,
+     "label": "DISEASE",
+     "text": "buyrak kasalliklariga"
+    },
+    {
+     "start": 4377,
+     "end": 4398,
+     "label": "ANATOMY",
+     "text": "buyrak arteriyalarida"
+    },
+    {
+     "start": 4400,
+     "end": 4406,
+     "label": "ANATOMY",
+     "text": "buyrak"
+    },
+    {
+     "start": 4463,
+     "end": 4466,
+     "label": "TEST",
+     "text": "KTA"
+    }
+   ]
+  },
+  {
+   "pilot_no": 8,
+   "id": "uzwiki-968220",
+   "topic": "nafas_olish",
+   "excerpt_start": 0,
+   "excerpt_end": 316,
+   "excerpt": "Oʻpka transplantatsiyasi – jarrohlik amaliyoti boʻlib, unda bir yoki ikkala oʻpka donor oʻpkasi bilan almashtiriladi. Donor oʻpkasini tirik yoki vafot etgan donordan olish mumkin..Tirik donor faqat bitta oʻpka segmentini berishi mumkin.'Baʼzi oʻpka kasalliklarida qabul qiluvchiga ikkita oʻpka kerak boʻlishi mumkin.",
+   "entities_manual": [
+    {
+     "start": 0,
+     "end": 24,
+     "label": "PROCEDURE",
+     "text": "Oʻpka transplantatsiyasi"
+    },
+    {
+     "start": 27,
+     "end": 46,
+     "label": "PROCEDURE",
+     "text": "jarrohlik amaliyoti"
+    },
+    {
+     "start": 76,
+     "end": 81,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    },
+    {
+     "start": 88,
+     "end": 95,
+     "label": "ANATOMY",
+     "text": "oʻpkasi"
+    },
+    {
+     "start": 124,
+     "end": 133,
+     "label": "ANATOMY",
+     "text": "oʻpkasini"
+    },
+    {
+     "start": 204,
+     "end": 220,
+     "label": "ANATOMY",
+     "text": "oʻpka segmentini"
+    },
+    {
+     "start": 243,
+     "end": 263,
+     "label": "DISEASE",
+     "text": "oʻpka kasalliklarida"
+    },
+    {
+     "start": 288,
+     "end": 293,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 0,
+     "end": 24,
+     "label": "PROCEDURE",
+     "text": "Oʻpka transplantatsiyasi"
+    },
+    {
+     "start": 27,
+     "end": 46,
+     "label": "PROCEDURE",
+     "text": "jarrohlik amaliyoti"
+    },
+    {
+     "start": 76,
+     "end": 81,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    },
+    {
+     "start": 88,
+     "end": 95,
+     "label": "ANATOMY",
+     "text": "oʻpkasi"
+    },
+    {
+     "start": 124,
+     "end": 133,
+     "label": "ANATOMY",
+     "text": "oʻpkasini"
+    },
+    {
+     "start": 204,
+     "end": 209,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    },
+    {
+     "start": 243,
+     "end": 263,
+     "label": "DISEASE",
+     "text": "oʻpka kasalliklarida"
+    },
+    {
+     "start": 288,
+     "end": 293,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    }
+   ]
+  },
+  {
+   "pilot_no": 9,
+   "id": "uzwiki-627809",
+   "topic": "nafas_olish",
+   "excerpt_start": 859,
+   "excerpt_end": 1329,
+   "excerpt": "Donor qonining ivib qolishiga toʻsqinlik qiladigan va uni uzoq muddat saqlaydigan (konservatsiya) vositalarining topilishi Qon quyishning yanada keng tarqalishiga imkon berdi.\n\nQon quyishda donordan olingan qon, shuningdek, qon oʻrnini bosuvchi suyuqliklar ishlatiladi. Shok, koʻp qon yoʻqotish bilan kechadigan operatsiyalar, ichki aʼzolardan (meʼda, oʻpka va boshqalar) qon ketganda, anemiya, yiringli jarayonlarda, kuyganda, zaharlanganda va boshqalarda qon quyiladi.",
+   "entities_manual": [
+    {
+     "start": 982,
+     "end": 996,
+     "label": "PROCEDURE",
+     "text": "Qon quyishning"
+    },
+    {
+     "start": 1036,
+     "end": 1048,
+     "label": "PROCEDURE",
+     "text": "Qon quyishda"
+    },
+    {
+     "start": 1083,
+     "end": 1115,
+     "label": "MEDICINE",
+     "text": "qon oʻrnini bosuvchi suyuqliklar"
+    },
+    {
+     "start": 1129,
+     "end": 1133,
+     "label": "DISEASE",
+     "text": "Shok"
+    },
+    {
+     "start": 1140,
+     "end": 1153,
+     "label": "SYMPTOM",
+     "text": "qon yoʻqotish"
+    },
+    {
+     "start": 1171,
+     "end": 1184,
+     "label": "PROCEDURE",
+     "text": "operatsiyalar"
+    },
+    {
+     "start": 1186,
+     "end": 1202,
+     "label": "ANATOMY",
+     "text": "ichki aʼzolardan"
+    },
+    {
+     "start": 1204,
+     "end": 1209,
+     "label": "ANATOMY",
+     "text": "meʼda"
+    },
+    {
+     "start": 1211,
+     "end": 1216,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    },
+    {
+     "start": 1231,
+     "end": 1243,
+     "label": "SYMPTOM",
+     "text": "qon ketganda"
+    },
+    {
+     "start": 1245,
+     "end": 1252,
+     "label": "DISEASE",
+     "text": "anemiya"
+    },
+    {
+     "start": 1316,
+     "end": 1328,
+     "label": "PROCEDURE",
+     "text": "qon quyiladi"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 982,
+     "end": 996,
+     "label": "PROCEDURE",
+     "text": "Qon quyishning"
+    },
+    {
+     "start": 1036,
+     "end": 1048,
+     "label": "PROCEDURE",
+     "text": "Qon quyishda"
+    },
+    {
+     "start": 1083,
+     "end": 1115,
+     "label": "MEDICINE",
+     "text": "qon oʻrnini bosuvchi suyuqliklar"
+    },
+    {
+     "start": 1129,
+     "end": 1133,
+     "label": "DISEASE",
+     "text": "Shok"
+    },
+    {
+     "start": 1140,
+     "end": 1153,
+     "label": "SYMPTOM",
+     "text": "qon yoʻqotish"
+    },
+    {
+     "start": 1171,
+     "end": 1184,
+     "label": "PROCEDURE",
+     "text": "operatsiyalar"
+    },
+    {
+     "start": 1186,
+     "end": 1202,
+     "label": "ANATOMY",
+     "text": "ichki aʼzolardan"
+    },
+    {
+     "start": 1204,
+     "end": 1209,
+     "label": "ANATOMY",
+     "text": "meʼda"
+    },
+    {
+     "start": 1211,
+     "end": 1216,
+     "label": "ANATOMY",
+     "text": "oʻpka"
+    },
+    {
+     "start": 1245,
+     "end": 1252,
+     "label": "DISEASE",
+     "text": "anemiya"
+    }
+   ]
+  },
+  {
+   "pilot_no": 10,
+   "id": "uzwiki-749571",
+   "topic": "onkologiya",
+   "excerpt_start": 2364,
+   "excerpt_end": 2781,
+   "excerpt": "Biroq, barcha leykemiyalarning 90% dan ortigʻi katta yoshli insonlarda tashxislanadi. CLL va AML kattalarda eng koʻp uchraydigan leykemiya turlari hisoblanadi.\n\nLeykopeniya\nLeykopeniya – 1ml qonda leykotsitlar sonining 4000tadan kamayishi. Leykopeniya soʻngi yillarda koʻproq uchraydigan kasallik. Leykopeniyaning eng ogʻir turi suyak koʻmigi zararlanishlari – oʻtkir leykozlar va nurlanish kasalliklarida kuzatiladi.",
+   "entities_manual": [
+    {
+     "start": 2378,
+     "end": 2394,
+     "label": "DISEASE",
+     "text": "leykemiyalarning"
+    },
+    {
+     "start": 2450,
+     "end": 2453,
+     "label": "DISEASE",
+     "text": "CLL"
+    },
+    {
+     "start": 2457,
+     "end": 2460,
+     "label": "DISEASE",
+     "text": "AML"
+    },
+    {
+     "start": 2493,
+     "end": 2502,
+     "label": "DISEASE",
+     "text": "leykemiya"
+    },
+    {
+     "start": 2525,
+     "end": 2536,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2537,
+     "end": 2548,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2561,
+     "end": 2573,
+     "label": "ANATOMY",
+     "text": "leykotsitlar"
+    },
+    {
+     "start": 2604,
+     "end": 2615,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2662,
+     "end": 2677,
+     "label": "DISEASE",
+     "text": "Leykopeniyaning"
+    },
+    {
+     "start": 2693,
+     "end": 2706,
+     "label": "ANATOMY",
+     "text": "suyak koʻmigi"
+    },
+    {
+     "start": 2725,
+     "end": 2741,
+     "label": "DISEASE",
+     "text": "oʻtkir leykozlar"
+    },
+    {
+     "start": 2745,
+     "end": 2769,
+     "label": "DISEASE",
+     "text": "nurlanish kasalliklarida"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 2378,
+     "end": 2394,
+     "label": "DISEASE",
+     "text": "leykemiyalarning"
+    },
+    {
+     "start": 2450,
+     "end": 2453,
+     "label": "DISEASE",
+     "text": "CLL"
+    },
+    {
+     "start": 2457,
+     "end": 2460,
+     "label": "DISEASE",
+     "text": "AML"
+    },
+    {
+     "start": 2493,
+     "end": 2502,
+     "label": "DISEASE",
+     "text": "leykemiya"
+    },
+    {
+     "start": 2525,
+     "end": 2536,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2537,
+     "end": 2548,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2561,
+     "end": 2573,
+     "label": "ANATOMY",
+     "text": "leykotsitlar"
+    },
+    {
+     "start": 2604,
+     "end": 2615,
+     "label": "DISEASE",
+     "text": "Leykopeniya"
+    },
+    {
+     "start": 2662,
+     "end": 2677,
+     "label": "DISEASE",
+     "text": "Leykopeniyaning"
+    },
+    {
+     "start": 2693,
+     "end": 2722,
+     "label": "DISEASE",
+     "text": "suyak koʻmigi zararlanishlari"
+    },
+    {
+     "start": 2725,
+     "end": 2741,
+     "label": "DISEASE",
+     "text": "oʻtkir leykozlar"
+    }
+   ]
+  },
+  {
+   "pilot_no": 11,
+   "id": "uzwiki-908856",
+   "topic": "onkologiya",
+   "excerpt_start": 557,
+   "excerpt_end": 935,
+   "excerpt": "Yuzaga keltiruvchi asosiy sabablari: portal gipertenziya va infiltratsiya tomonidan shakllangan Leykemiyava limfomalar hisoblanadi. Shunday qilib,kattalashgan taloqni topish portal gipertenziyaning muhim belgisi hisoblanadi.\n\nTa'rifi\n\nTa'riflash uchun standart tizim splenomegaliya kunlik rentgenografiya bu:\n\nOddiy (splenomegaliyagacha): eng katta o'lcham 11 sm dan kam bo'ladi",
+   "entities_manual": [
+    {
+     "start": 594,
+     "end": 613,
+     "label": "DISEASE",
+     "text": "portal gipertenziya"
+    },
+    {
+     "start": 653,
+     "end": 662,
+     "label": "DISEASE",
+     "text": "Leykemiya"
+    },
+    {
+     "start": 665,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "limfomalar"
+    },
+    {
+     "start": 716,
+     "end": 723,
+     "label": "ANATOMY",
+     "text": "taloqni"
+    },
+    {
+     "start": 731,
+     "end": 754,
+     "label": "DISEASE",
+     "text": "portal gipertenziyaning"
+    },
+    {
+     "start": 824,
+     "end": 838,
+     "label": "SYMPTOM",
+     "text": "splenomegaliya"
+    },
+    {
+     "start": 846,
+     "end": 861,
+     "label": "TEST",
+     "text": "rentgenografiya"
+    },
+    {
+     "start": 874,
+     "end": 893,
+     "label": "SYMPTOM",
+     "text": "splenomegaliyagacha"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 594,
+     "end": 613,
+     "label": "DISEASE",
+     "text": "portal gipertenziya"
+    },
+    {
+     "start": 665,
+     "end": 675,
+     "label": "DISEASE",
+     "text": "limfomalar"
+    },
+    {
+     "start": 716,
+     "end": 723,
+     "label": "ANATOMY",
+     "text": "taloqni"
+    },
+    {
+     "start": 731,
+     "end": 754,
+     "label": "DISEASE",
+     "text": "portal gipertenziyaning"
+    },
+    {
+     "start": 824,
+     "end": 838,
+     "label": "SYMPTOM",
+     "text": "splenomegaliya"
+    },
+    {
+     "start": 846,
+     "end": 861,
+     "label": "TEST",
+     "text": "rentgenografiya"
+    },
+    {
+     "start": 874,
+     "end": 893,
+     "label": "SYMPTOM",
+     "text": "splenomegaliyagacha"
+    }
+   ]
+  },
+  {
+   "pilot_no": 12,
+   "id": "uzwiki-727148",
+   "topic": "teri_kasalliklari",
+   "excerpt_start": 2352,
+   "excerpt_end": 2688,
+   "excerpt": "Oʻsimliklar gullash faslida tugʻilish\n\nDiagnostikasi\n\nAllergik rinitga tipik simptomlar, tibbiy koʻruv va kasallikning davolashga javobiga qarab tashxis qoʻyiladi. Agar simptomlar ogʻir darajada, davoga yetarlicha taʼsir etmasa va tashxis nomaʼlumligicha qolsa, teri prik testidan foydalanib allergen aniqlanadi va tashxis tasdiqlanadi.",
+   "entities_manual": [
+    {
+     "start": 2406,
+     "end": 2422,
+     "label": "DISEASE",
+     "text": "Allergik rinitga"
+    },
+    {
+     "start": 2614,
+     "end": 2632,
+     "label": "TEST",
+     "text": "teri prik testidan"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 2406,
+     "end": 2422,
+     "label": "DISEASE",
+     "text": "Allergik rinitga"
+    },
+    {
+     "start": 2614,
+     "end": 2632,
+     "label": "TEST",
+     "text": "teri prik testidan"
+    }
+   ]
+  },
+  {
+   "pilot_no": 13,
+   "id": "uzwiki-612665",
+   "topic": "teri_kasalliklari",
+   "excerpt_start": 500,
+   "excerpt_end": 833,
+   "excerpt": "Oddiy Ekzema oʻtkir kechganda kasallik toʻsatdan boshlanadi. Dastlab teri qichishadi, qizarib, bir oz shishadi va unda tariqdek tugunchalar, poʻsti yupqa pufakchalar paydo boʻladi. Bemor qashinganda pufakchalar tez yorilib, ulardan tiniq suyuqlik chiqadi. Toshmalar suvlanishi natijasida yangi pufakchalar hosil boʻlaveradi (nam E.).",
+   "entities_manual": [
+    {
+     "start": 500,
+     "end": 512,
+     "label": "DISEASE",
+     "text": "Oddiy Ekzema"
+    },
+    {
+     "start": 569,
+     "end": 573,
+     "label": "ANATOMY",
+     "text": "teri"
+    },
+    {
+     "start": 628,
+     "end": 639,
+     "label": "SYMPTOM",
+     "text": "tugunchalar"
+    },
+    {
+     "start": 654,
+     "end": 665,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    },
+    {
+     "start": 699,
+     "end": 710,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    },
+    {
+     "start": 756,
+     "end": 765,
+     "label": "SYMPTOM",
+     "text": "Toshmalar"
+    },
+    {
+     "start": 794,
+     "end": 805,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    },
+    {
+     "start": 829,
+     "end": 831,
+     "label": "DISEASE",
+     "text": "E."
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 506,
+     "end": 512,
+     "label": "DISEASE",
+     "text": "Ekzema"
+    },
+    {
+     "start": 569,
+     "end": 573,
+     "label": "ANATOMY",
+     "text": "teri"
+    },
+    {
+     "start": 628,
+     "end": 639,
+     "label": "SYMPTOM",
+     "text": "tugunchalar"
+    },
+    {
+     "start": 654,
+     "end": 665,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    },
+    {
+     "start": 699,
+     "end": 710,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    },
+    {
+     "start": 756,
+     "end": 765,
+     "label": "SYMPTOM",
+     "text": "Toshmalar"
+    },
+    {
+     "start": 794,
+     "end": 805,
+     "label": "SYMPTOM",
+     "text": "pufakchalar"
+    }
+   ]
+  },
+  {
+   "pilot_no": 14,
+   "id": "uzwiki-858441",
+   "topic": "umumiy_tibbiyot",
+   "excerpt_start": 3126,
+   "excerpt_end": 3443,
+   "excerpt": "Chaqaloqlar tugʻilish paytida kasal onadan Neisser gonokokkini yuqtiradi va 2-3 kundan soʻng uning koʻzi qizaradi, qovoqlari qattiq shishadi va koʻzidan qizgʻish yuvindi (goʻsht ivindisiga oʻxshash) suyuqlik chiqa boshlaydi, uning qovoqlari qattiq shishgandan\nkoʻkimtir tus oladi va juda taranglashib ochilmay qoladi.",
+   "entities_manual": [
+    {
+     "start": 3225,
+     "end": 3230,
+     "label": "ANATOMY",
+     "text": "koʻzi"
+    },
+    {
+     "start": 3241,
+     "end": 3250,
+     "label": "ANATOMY",
+     "text": "qovoqlari"
+    },
+    {
+     "start": 3270,
+     "end": 3278,
+     "label": "ANATOMY",
+     "text": "koʻzidan"
+    },
+    {
+     "start": 3357,
+     "end": 3366,
+     "label": "ANATOMY",
+     "text": "qovoqlari"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 3225,
+     "end": 3230,
+     "label": "ANATOMY",
+     "text": "koʻzi"
+    },
+    {
+     "start": 3241,
+     "end": 3250,
+     "label": "ANATOMY",
+     "text": "qovoqlari"
+    },
+    {
+     "start": 3270,
+     "end": 3278,
+     "label": "ANATOMY",
+     "text": "koʻzidan"
+    },
+    {
+     "start": 3357,
+     "end": 3366,
+     "label": "ANATOMY",
+     "text": "qovoqlari"
+    }
+   ]
+  },
+  {
+   "pilot_no": 15,
+   "id": "uzwiki-967793",
+   "topic": "umumiy_tibbiyot",
+   "excerpt_start": 2236,
+   "excerpt_end": 2706,
+   "excerpt": "Buyrak transplantatsiyasi ehtimoli haqida birinchi eslatmalardan biri amerikalik tibbiyot tadqiqotchisi Saymon Fleksner, u 1907 yilda Chikago universitetida „Patologiya tendentsiyalari“ mavzusidagi maqolasini oʻqishda buni oʻsha paytda amalga oshirish mumkinligini aytdi. Kelajakda insonning kasal aʼzolarini sogʻlom organlarga jarrohlik yoʻli bilan almashtirish mumkin ekanligini arteriyalar, oshqozon, buyraklar va yuraklarni transplantatsiya qilish mumkin deb aytgan.",
+   "entities_manual": [
+    {
+     "start": 2236,
+     "end": 2261,
+     "label": "PROCEDURE",
+     "text": "Buyrak transplantatsiyasi"
+    },
+    {
+     "start": 2617,
+     "end": 2628,
+     "label": "ANATOMY",
+     "text": "arteriyalar"
+    },
+    {
+     "start": 2630,
+     "end": 2638,
+     "label": "ANATOMY",
+     "text": "oshqozon"
+    },
+    {
+     "start": 2640,
+     "end": 2649,
+     "label": "ANATOMY",
+     "text": "buyraklar"
+    },
+    {
+     "start": 2653,
+     "end": 2663,
+     "label": "ANATOMY",
+     "text": "yuraklarni"
+    },
+    {
+     "start": 2664,
+     "end": 2680,
+     "label": "PROCEDURE",
+     "text": "transplantatsiya"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 2236,
+     "end": 2261,
+     "label": "PROCEDURE",
+     "text": "Buyrak transplantatsiyasi"
+    },
+    {
+     "start": 2617,
+     "end": 2628,
+     "label": "ANATOMY",
+     "text": "arteriyalar"
+    },
+    {
+     "start": 2630,
+     "end": 2638,
+     "label": "ANATOMY",
+     "text": "oshqozon"
+    },
+    {
+     "start": 2640,
+     "end": 2649,
+     "label": "ANATOMY",
+     "text": "buyraklar"
+    },
+    {
+     "start": 2653,
+     "end": 2663,
+     "label": "ANATOMY",
+     "text": "yuraklarni"
+    },
+    {
+     "start": 2664,
+     "end": 2680,
+     "label": "PROCEDURE",
+     "text": "transplantatsiya"
+    }
+   ]
+  },
+  {
+   "pilot_no": 16,
+   "id": "uzwiki-483182",
+   "topic": "yuqumli_kasalliklar",
+   "excerpt_start": 0,
+   "excerpt_end": 331,
+   "excerpt": "Klinik qon tahlili- qon tarkibidagi gemoglobin, eritrozit, leykozit, trombozitlar, rang koʻrsatkichni baholab beruvchi vrachlik analizi hisoblanadi. Analiz yordamida leykozitar formula va eritrozitlar choʻkish tezligini baholash, anemiya va yalligʻlanish jarayonlarini aniqlash mumkin. Analiz uchun barmoq yoki venadan qon olinadi.",
+   "entities_manual": [
+    {
+     "start": 0,
+     "end": 18,
+     "label": "TEST",
+     "text": "Klinik qon tahlili"
+    },
+    {
+     "start": 48,
+     "end": 57,
+     "label": "ANATOMY",
+     "text": "eritrozit"
+    },
+    {
+     "start": 59,
+     "end": 67,
+     "label": "ANATOMY",
+     "text": "leykozit"
+    },
+    {
+     "start": 69,
+     "end": 81,
+     "label": "ANATOMY",
+     "text": "trombozitlar"
+    },
+    {
+     "start": 166,
+     "end": 184,
+     "label": "TEST",
+     "text": "leykozitar formula"
+    },
+    {
+     "start": 188,
+     "end": 219,
+     "label": "TEST",
+     "text": "eritrozitlar choʻkish tezligini"
+    },
+    {
+     "start": 230,
+     "end": 237,
+     "label": "DISEASE",
+     "text": "anemiya"
+    },
+    {
+     "start": 299,
+     "end": 305,
+     "label": "ANATOMY",
+     "text": "barmoq"
+    },
+    {
+     "start": 311,
+     "end": 318,
+     "label": "ANATOMY",
+     "text": "venadan"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 0,
+     "end": 18,
+     "label": "TEST",
+     "text": "Klinik qon tahlili"
+    },
+    {
+     "start": 48,
+     "end": 57,
+     "label": "ANATOMY",
+     "text": "eritrozit"
+    },
+    {
+     "start": 59,
+     "end": 67,
+     "label": "ANATOMY",
+     "text": "leykozit"
+    },
+    {
+     "start": 69,
+     "end": 81,
+     "label": "ANATOMY",
+     "text": "trombozitlar"
+    },
+    {
+     "start": 166,
+     "end": 184,
+     "label": "TEST",
+     "text": "leykozitar formula"
+    },
+    {
+     "start": 188,
+     "end": 219,
+     "label": "TEST",
+     "text": "eritrozitlar choʻkish tezligini"
+    },
+    {
+     "start": 230,
+     "end": 237,
+     "label": "DISEASE",
+     "text": "anemiya"
+    },
+    {
+     "start": 299,
+     "end": 305,
+     "label": "ANATOMY",
+     "text": "barmoq"
+    },
+    {
+     "start": 311,
+     "end": 318,
+     "label": "ANATOMY",
+     "text": "venadan"
+    }
+   ]
+  },
+  {
+   "pilot_no": 17,
+   "id": "uzwiki-516143",
+   "topic": "yuqumli_kasalliklar",
+   "excerpt_start": 0,
+   "excerpt_end": 328,
+   "excerpt": "Koʻngil aynishi - toʻsh osti so hasida sodir boʻladigan oʻziga xos noxushlik hissi; koʻpincha kusishdan avval ruy beradi. Ovqatdan zaharlanganda, qorin boʻshligʻi aʼzolari kasalliklarida, homiladorlikning boshlangʻich davrida, markaziy nerv sistemasi kasalliklari va shikastlanishlarida, oʻtkir yuqumli kasalliklarda kuzatiladi.",
+   "entities_manual": [
+    {
+     "start": 0,
+     "end": 15,
+     "label": "SYMPTOM",
+     "text": "Koʻngil aynishi"
+    },
+    {
+     "start": 18,
+     "end": 28,
+     "label": "ANATOMY",
+     "text": "toʻsh osti"
+    },
+    {
+     "start": 67,
+     "end": 82,
+     "label": "SYMPTOM",
+     "text": "noxushlik hissi"
+    },
+    {
+     "start": 94,
+     "end": 103,
+     "label": "SYMPTOM",
+     "text": "kusishdan"
+    },
+    {
+     "start": 146,
+     "end": 186,
+     "label": "DISEASE",
+     "text": "qorin boʻshligʻi aʼzolari kasalliklarida"
+    },
+    {
+     "start": 227,
+     "end": 263,
+     "label": "DISEASE",
+     "text": "markaziy nerv sistemasi kasalliklari"
+    },
+    {
+     "start": 288,
+     "end": 316,
+     "label": "DISEASE",
+     "text": "oʻtkir yuqumli kasalliklarda"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 0,
+     "end": 15,
+     "label": "SYMPTOM",
+     "text": "Koʻngil aynishi"
+    },
+    {
+     "start": 18,
+     "end": 28,
+     "label": "ANATOMY",
+     "text": "toʻsh osti"
+    },
+    {
+     "start": 67,
+     "end": 82,
+     "label": "SYMPTOM",
+     "text": "noxushlik hissi"
+    },
+    {
+     "start": 94,
+     "end": 103,
+     "label": "SYMPTOM",
+     "text": "kusishdan"
+    },
+    {
+     "start": 146,
+     "end": 186,
+     "label": "DISEASE",
+     "text": "qorin boʻshligʻi aʼzolari kasalliklarida"
+    },
+    {
+     "start": 227,
+     "end": 263,
+     "label": "DISEASE",
+     "text": "markaziy nerv sistemasi kasalliklari"
+    },
+    {
+     "start": 288,
+     "end": 316,
+     "label": "DISEASE",
+     "text": "oʻtkir yuqumli kasalliklarda"
+    }
+   ]
+  },
+  {
+   "pilot_no": 18,
+   "id": "uzwiki-615726",
+   "topic": "yurak_qon_tomir",
+   "excerpt_start": 955,
+   "excerpt_end": 1382,
+   "excerpt": "Jismoniy yo ruhiy zoʻriqish, qattiq ishlash, ortiqroq ovqat yoki suyuqlik isteʼmol qilish va boshqalar koʻpincha Yurak astmasi xurujiga olib keladi; baʼzan xuruj kasallik belgisi yoki asorati sifatida namoyon boʻladi. Xuruj uyquda toʻsatdan boshlanadi. Bemorga havo yetmay, oʻrnidan turib oʻtiradi, nafasi qisib, xirillab qoladi, koʻkaradi, muzdek ter bosib, halloslaydi, pulsi tezlashadi, oʻlib qolayotgandek vahimaga tushadi.",
+   "entities_manual": [
+    {
+     "start": 1068,
+     "end": 1081,
+     "label": "DISEASE",
+     "text": "Yurak astmasi"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 1068,
+     "end": 1081,
+     "label": "DISEASE",
+     "text": "Yurak astmasi"
+    }
+   ]
+  },
+  {
+   "pilot_no": 19,
+   "id": "uzwiki-456498",
+   "topic": "yurak_qon_tomir",
+   "excerpt_start": 0,
+   "excerpt_end": 335,
+   "excerpt": "Gipertenziya (giper... va lot. Tensio — kuchayish) — aslida qon tomirlari, organizm kovak aʼzolari, boʻshliqlari va toʻqimalarda gidrostatik bosimning ortishini anglatuvchi umumiy tushuncha. Gipertenziya termini koʻproq kalla ichki bosimi va kon tomirlari (arteriya va vena) bosimi oshganda qoʻllaniladi (qarang Gipertoniya kasalligi).",
+   "entities_manual": [
+    {
+     "start": 0,
+     "end": 12,
+     "label": "DISEASE",
+     "text": "Gipertenziya"
+    },
+    {
+     "start": 60,
+     "end": 73,
+     "label": "ANATOMY",
+     "text": "qon tomirlari"
+    },
+    {
+     "start": 84,
+     "end": 98,
+     "label": "ANATOMY",
+     "text": "kovak aʼzolari"
+    },
+    {
+     "start": 191,
+     "end": 203,
+     "label": "DISEASE",
+     "text": "Gipertenziya"
+    },
+    {
+     "start": 242,
+     "end": 255,
+     "label": "ANATOMY",
+     "text": "kon tomirlari"
+    },
+    {
+     "start": 257,
+     "end": 265,
+     "label": "ANATOMY",
+     "text": "arteriya"
+    },
+    {
+     "start": 269,
+     "end": 273,
+     "label": "ANATOMY",
+     "text": "vena"
+    },
+    {
+     "start": 312,
+     "end": 333,
+     "label": "DISEASE",
+     "text": "Gipertoniya kasalligi"
+    }
+   ],
+   "entities_auto_rules": [
+    {
+     "start": 0,
+     "end": 12,
+     "label": "DISEASE",
+     "text": "Gipertenziya"
+    },
+    {
+     "start": 60,
+     "end": 73,
+     "label": "ANATOMY",
+     "text": "qon tomirlari"
+    },
+    {
+     "start": 84,
+     "end": 98,
+     "label": "ANATOMY",
+     "text": "kovak aʼzolari"
+    },
+    {
+     "start": 191,
+     "end": 203,
+     "label": "DISEASE",
+     "text": "Gipertenziya"
+    },
+    {
+     "start": 220,
+     "end": 225,
+     "label": "ANATOMY",
+     "text": "kalla"
+    },
+    {
+     "start": 242,
+     "end": 255,
+     "label": "ANATOMY",
+     "text": "kon tomirlari"
+    },
+    {
+     "start": 257,
+     "end": 265,
+     "label": "ANATOMY",
+     "text": "arteriya"
+    },
+    {
+     "start": 269,
+     "end": 273,
+     "label": "ANATOMY",
+     "text": "vena"
+    },
+    {
+     "start": 312,
+     "end": 333,
+     "label": "DISEASE",
+     "text": "Gipertoniya kasalligi"
+    }
+   ]
+  }
+ ],
+ "agreement": {
+  "exact_match_tp": 129,
+  "only_auto": 7,
+  "only_manual": 15,
+  "precision_vs_manual": 0.949,
+  "recall_vs_manual": 0.896,
+  "f1": 0.921
+ },
+ "differences": [
+  {
+   "pilot": 0,
+   "id": "uzwiki-742501",
+   "side": "faqat_qolda",
+   "text": "apatiko-abulik",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 1,
+   "id": "uzwiki-827874",
+   "side": "faqat_avtomatik",
+   "text": "shizofreniyasi",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 1,
+   "id": "uzwiki-827874",
+   "side": "faqat_qolda",
+   "text": "bolalik shizofreniyasi",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 2,
+   "id": "uzwiki-551989",
+   "side": "faqat_qolda",
+   "text": "P.ga",
+   "label": "MEDICINE"
+  },
+  {
+   "pilot": 2,
+   "id": "uzwiki-551989",
+   "side": "faqat_qolda",
+   "text": "P.",
+   "label": "MEDICINE"
+  },
+  {
+   "pilot": 4,
+   "id": "uzwiki-731454",
+   "side": "faqat_avtomatik",
+   "text": "Insulin qarshiligining",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 4,
+   "id": "uzwiki-731454",
+   "side": "faqat_qolda",
+   "text": "Insulin qarshiligining klinik sindromi",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 4,
+   "id": "uzwiki-731454",
+   "side": "faqat_qolda",
+   "text": "buzilgan glyukoza bardoshlik",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 6,
+   "id": "uzwiki-511099",
+   "side": "faqat_avtomatik",
+   "text": "AKT",
+   "label": "TEST"
+  },
+  {
+   "pilot": 6,
+   "id": "uzwiki-511099",
+   "side": "faqat_qolda",
+   "text": "AKT skanerlash",
+   "label": "TEST"
+  },
+  {
+   "pilot": 8,
+   "id": "uzwiki-968220",
+   "side": "faqat_avtomatik",
+   "text": "oʻpka",
+   "label": "ANATOMY"
+  },
+  {
+   "pilot": 8,
+   "id": "uzwiki-968220",
+   "side": "faqat_qolda",
+   "text": "oʻpka segmentini",
+   "label": "ANATOMY"
+  },
+  {
+   "pilot": 9,
+   "id": "uzwiki-627809",
+   "side": "faqat_qolda",
+   "text": "qon ketganda",
+   "label": "SYMPTOM"
+  },
+  {
+   "pilot": 9,
+   "id": "uzwiki-627809",
+   "side": "faqat_qolda",
+   "text": "qon quyiladi",
+   "label": "PROCEDURE"
+  },
+  {
+   "pilot": 10,
+   "id": "uzwiki-749571",
+   "side": "faqat_avtomatik",
+   "text": "suyak koʻmigi zararlanishlari",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 10,
+   "id": "uzwiki-749571",
+   "side": "faqat_qolda",
+   "text": "suyak koʻmigi",
+   "label": "ANATOMY"
+  },
+  {
+   "pilot": 10,
+   "id": "uzwiki-749571",
+   "side": "faqat_qolda",
+   "text": "nurlanish kasalliklarida",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 11,
+   "id": "uzwiki-908856",
+   "side": "faqat_qolda",
+   "text": "Leykemiya",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 13,
+   "id": "uzwiki-612665",
+   "side": "faqat_avtomatik",
+   "text": "Ekzema",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 13,
+   "id": "uzwiki-612665",
+   "side": "faqat_qolda",
+   "text": "Oddiy Ekzema",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 13,
+   "id": "uzwiki-612665",
+   "side": "faqat_qolda",
+   "text": "E.",
+   "label": "DISEASE"
+  },
+  {
+   "pilot": 19,
+   "id": "uzwiki-456498",
+   "side": "faqat_avtomatik",
+   "text": "kalla",
+   "label": "ANATOMY"
+  }
+ ]
+}

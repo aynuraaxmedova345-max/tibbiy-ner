@@ -1,0 +1,199 @@
+{
+ "yaratilgan": "2026-12-22T06:17:57+00:00",
+ "tegset_versiyasi": "tibbiy-v1.0",
+ "annotatsiya_turi": "AI (lug'at + kontekst qoidalari) annotatsiyasi; mustaqil ekspert tomonidan tasdiqlanmagan; oltin standart emas",
+ "manba": "Biriktirilgan tibbiy-korpus-100k.zip (SHA-256 41ff4ac2e1fa3fde02abedad6b14c45373579752f7a88b81620895fe920bd1d3); README/stats: 184 maqola, 100 017 so'z. Topshiriqda 146 maqola / 99 995 so'z deb ko'rsatilgan - mos emas (ochiq masala).",
+ "yozuvlar": {
+  "manba": 184,
+  "annotatsiya": 184,
+  "tegsiz": 0,
+  "tegsiz_idlar": []
+ },
+ "obyektlar_jami": 10994,
+ "toifa_boyicha": {
+  "DISEASE": 4442,
+  "SYMPTOM": 1288,
+  "MEDICINE": 1216,
+  "ANATOMY": 2903,
+  "PROCEDURE": 580,
+  "TEST": 565
+ },
+ "mavzu_boyicha": {
+  "asab_va_ruhiy_salomatlik": {
+   "yozuvlar": 14,
+   "obyektlar": 682,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 101,
+    "DISEASE": 402,
+    "MEDICINE": 62,
+    "PROCEDURE": 12,
+    "SYMPTOM": 97,
+    "TEST": 8
+   }
+  },
+  "dori_va_davolash": {
+   "yozuvlar": 15,
+   "obyektlar": 904,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 131,
+    "DISEASE": 236,
+    "MEDICINE": 363,
+    "PROCEDURE": 103,
+    "SYMPTOM": 68,
+    "TEST": 3
+   }
+  },
+  "hazm_va_endokrinologiya": {
+   "yozuvlar": 17,
+   "obyektlar": 1830,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 505,
+    "DISEASE": 715,
+    "MEDICINE": 313,
+    "PROCEDURE": 38,
+    "SYMPTOM": 208,
+    "TEST": 51
+   }
+  },
+  "jarrohlik_va_diagnostika": {
+   "yozuvlar": 14,
+   "obyektlar": 1293,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 355,
+    "DISEASE": 269,
+    "MEDICINE": 114,
+    "PROCEDURE": 195,
+    "SYMPTOM": 140,
+    "TEST": 220
+   }
+  },
+  "nafas_olish": {
+   "yozuvlar": 12,
+   "obyektlar": 449,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 145,
+    "DISEASE": 174,
+    "MEDICINE": 17,
+    "PROCEDURE": 34,
+    "SYMPTOM": 42,
+    "TEST": 37
+   }
+  },
+  "onkologiya": {
+   "yozuvlar": 9,
+   "obyektlar": 898,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 235,
+    "DISEASE": 486,
+    "MEDICINE": 10,
+    "PROCEDURE": 41,
+    "SYMPTOM": 85,
+    "TEST": 41
+   }
+  },
+  "teri_kasalliklari": {
+   "yozuvlar": 4,
+   "obyektlar": 249,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 71,
+    "DISEASE": 113,
+    "MEDICINE": 22,
+    "PROCEDURE": 1,
+    "SYMPTOM": 40,
+    "TEST": 2
+   }
+  },
+  "umumiy_tibbiyot": {
+   "yozuvlar": 4,
+   "obyektlar": 394,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 192,
+    "DISEASE": 135,
+    "MEDICINE": 10,
+    "PROCEDURE": 31,
+    "SYMPTOM": 19,
+    "TEST": 7
+   }
+  },
+  "yuqumli_kasalliklar": {
+   "yozuvlar": 81,
+   "obyektlar": 2548,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 556,
+    "DISEASE": 1237,
+    "MEDICINE": 247,
+    "PROCEDURE": 71,
+    "SYMPTOM": 403,
+    "TEST": 34
+   }
+  },
+  "yurak_qon_tomir": {
+   "yozuvlar": 14,
+   "obyektlar": 1747,
+   "tegsiz_yozuvlar": 0,
+   "toifalar": {
+    "ANATOMY": 612,
+    "DISEASE": 675,
+    "MEDICINE": 58,
+    "PROCEDURE": 54,
+    "SYMPTOM": 186,
+    "TEST": 162
+   }
+  }
+ },
+ "bahsli_holatlar": {
+  "jami": 150,
+  "sabab_boyicha": {
+   "bir harfli qisqartma maqola sarlavhasi deb taxmin qilindi": 122,
+   "insulin: dori (MEDICINE) yoki tabiiy gormon ma'nosi kontekstdan aniq emas": 17,
+   "adrenalin: dori yoki tabiiy gormon/mediator ma'nosi aniq emas": 3,
+   "gap boshidagi bosh harfli so'z + kasallik/sindrom: eponim ekanligi aniq emas": 3,
+   "interferon: dori yoki organizm oqsili ma'nosi aniq emas": 1,
+   "bosh so'zi tushib qolgan elliptik sindrom nomi": 1,
+   "manbada ikki so'z qo'shilib ketgan ('Leykemiya va'); matn o'zgartirilmaydi": 1,
+   "dori emas, sintez xomashyosi bo'lgan kimyoviy modda": 1,
+   "belgi fe'l shaklida ifodalangan": 1
+  },
+  "qaror_boyicha": {
+   "teglandi": 122,
+   "teglanmadi": 28
+  }
+ },
+ "ustki_indeksli_obyektlar": {
+  "soni": 0,
+  "manbadagi_ustki_indeks_belgilari": 0,
+  "annotatsiyadagi": 0,
+  "misollar": []
+ },
+ "tekshiruvlar": {
+  "manba_fayllari_ozgarmagan": true,
+  "yozuvlar_soni_mos": true,
+  "id_yagona": true,
+  "id_toplami_manba_bilan_bir_xil": true,
+  "id_manbada_bor": true,
+  "matn_ozgarmagan": true,
+  "sha256_mos": true,
+  "boshqa_maydonlar_ozgarmagan": true,
+  "entities_royxat": true,
+  "obyekt_maydonlari": true,
+  "teg_tegsetdan": true,
+  "ofset_chegarasi": true,
+  "text_start_end_teng": true,
+  "chekka_bosh_joy_yoq": true,
+  "ustma_ust_yoq": true,
+  "obyektlar_tartiblangan": true,
+  "ustki_indekslar_saqlangan": true,
+  "tekshiruv_royxati_ofsetlari": true
+ },
+ "hammasi_otdi": true,
+ "xatolar": {}
+}
