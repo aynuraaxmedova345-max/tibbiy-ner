@@ -1,0 +1,2 @@
+{"corpus_dir": "tibbiy-korpus-100k", "annotator": "med_annotate", "batch_size": 20, "title_field": "title",
+ "source_info": {"source_note": "Biriktirilgan tibbiy-korpus-100k.zip (SHA-256 41ff4ac2e1fa3fde02abedad6b14c45373579752f7a88b81620895fe920bd1d3); README/stats: 184 maqola, 100 017 so'z. Topshiriqda 146 maqola / 99 995 so'z deb ko'rsatilgan - mos emas (ochiq masala)."}}

@@ -1,0 +1,4 @@
+{"id": "uzwiki-742501", "topic": "asab_va_ruhiy_salomatlik", "batch": "pilot", "text": "apatiko-abulik", "candidate_labels": ["DISEASE", "O"], "reason": "bosh so'zi tushib qolgan elliptik sindrom nomi", "decision": "teglanmadi"}
+{"id": "uzwiki-908856", "topic": "onkologiya", "batch": "pilot", "text": "Leykemiyava", "candidate_labels": ["DISEASE", "O"], "reason": "manbada ikki so'z qo'shilib ketgan ('Leykemiya va'); matn o'zgartirilmaydi", "decision": "teglanmadi"}
+{"id": "uzwiki-551989", "topic": "dori_va_davolash", "batch": "pilot", "text": "6-aminopenitsillin kislota", "candidate_labels": ["MEDICINE", "O"], "reason": "dori emas, sintez xomashyosi bo'lgan kimyoviy modda", "decision": "teglanmadi"}
+{"id": "uzwiki-627809", "topic": "nafas_olish", "batch": "pilot", "text": "qon ketganda", "candidate_labels": ["SYMPTOM", "O"], "reason": "belgi fe'l shaklida ifodalangan", "decision": "teglanmadi (qo'llanma: faqat ot shakllari)"}

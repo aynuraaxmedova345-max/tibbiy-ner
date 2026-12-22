@@ -1,0 +1,48 @@
+{
+  "documents": 184,
+  "words": 100017,
+  "topics": {
+    "asab_va_ruhiy_salomatlik": {
+      "documents": 14,
+      "words": 9013
+    },
+    "dori_va_davolash": {
+      "documents": 15,
+      "words": 7970
+    },
+    "hazm_va_endokrinologiya": {
+      "documents": 17,
+      "words": 15237
+    },
+    "jarrohlik_va_diagnostika": {
+      "documents": 14,
+      "words": 8990
+    },
+    "nafas_olish": {
+      "documents": 12,
+      "words": 3682
+    },
+    "onkologiya": {
+      "documents": 9,
+      "words": 7174
+    },
+    "teri_kasalliklari": {
+      "documents": 4,
+      "words": 1606
+    },
+    "umumiy_tibbiyot": {
+      "documents": 4,
+      "words": 4007
+    },
+    "yuqumli_kasalliklar": {
+      "documents": 81,
+      "words": 28893
+    },
+    "yurak_qon_tomir": {
+      "documents": 14,
+      "words": 13445
+    }
+  },
+  "additional_cleanup": 13,
+  "selection_audit": {}
+}

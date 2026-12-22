@@ -1,0 +1,32 @@
+{
+ "version": "tibbiy-v1.0",
+ "date": "2026-12-22",
+ "status": "amalda",
+ "span_policy": "Obyekt chegarasi so'z (token) chegarasi bo'yicha: grammatik qo'shimchalar (-ning, -ga, -lar, -i/-si ...) obyekt ichida qoladi. Indekslar Unicode belgilarida, 0 dan, start kiradi, end kirmaydi.",
+ "labels": {
+  "DISEASE": {"definition": "Kasallik, sindrom, buzilish, o'sma, jarohat yoki patologik holatning nomi (eponimlar, qisqartmalar va 'o'tkir/surunkali/2-tip' kabi nomga kiruvchi aniqlovchilar bilan).",
+              "examples": ["2-tip qandli diabet", "miokard infarkti", "oshqozon saratoni", "COVID-19", "Rett sindromi", "anemiya", "shok"],
+              "excludes": ["umumiy 'kasallik', 'infeksiya', 'yallig'lanish' so'zlari yolg'iz", "qo'zg'atuvchi (virus, bakteriya) nomlari", "'gripp virusi' kabi qo'zg'atuvchi ma'nosi"]},
+  "SYMPTOM": {"definition": "Bemorda kuzatiladigan belgi, shikoyat yoki klinik/laborator topilma (ot yoki otlashgan shaklda).",
+              "examples": ["isitma", "bosh og'rig'i", "ko'ngil aynishi", "splenomegaliya", "taxikardiya", "giperglikemiya", "yuqori qon bosimi"],
+              "excludes": ["fe'l shaklidagi ifodalar: 'teri qichishadi', 'qon ketganda'", "his-tuyg'u so'zlari umumiy ma'noda"]},
+  "MEDICINE": {"definition": "Dori moddasi, preparat, dori guruhi (sinfi), vaksina, zardob yoki davolash uchun yuboriladigan eritma.",
+               "examples": ["azitromitsin", "antibiotiklar", "lidokain", "vaksina", "insulin (dori sifatida yuborilganda)", "glyukoza eritmasi"],
+               "excludes": ["tabiiy gormon/oqsil ma'nosidagi insulin, adrenalin, gemoglobin", "umumiy 'dori', 'preparat' so'zlari"]},
+  "ANATOMY": {"definition": "Tana a'zosi, qismi, to'qimasi, tizimi yoki hujayra turi.",
+              "examples": ["buyrak arteriyalari", "oshqozon osti bezi", "markaziy nerv sistemasi", "eritrotsitlar", "suyak ko'migi"],
+              "excludes": ["umumiy 'a'zo', 'organ', 'to'qima', 'hujayra' so'zlari yolg'iz", "qon va siydik kabi suyuqliklar yolg'iz", "'ko'zda tutilgan' iborasi"]},
+  "PROCEDURE": {"definition": "Davolash, jarrohlik, anesteziya, profilaktika yoki reabilitatsiya muolajasi.",
+                "examples": ["gemodializ", "appendektomiya", "qon quyish", "buyrak transplantatsiyasi", "emlash", "kimyoterapiya", "operatsiya"],
+                "excludes": ["umumiy 'davolash', 'terapiya' so'zlari yolg'iz", "diagnostika maqsadidagi tekshiruvlar (TEST)"]},
+  "TEST": {"definition": "Diagnostika maqsadidagi tekshiruv, tahlil, tasvirlash yoki o'lchash usuli.",
+           "examples": ["biopsiya", "kompyuter tomografiyasi", "EKG", "klinik qon tahlili", "teri prik testi", "ekskretor urografiya"],
+           "excludes": ["umumiy 'tekshiruv', 'test' so'zlari yolg'iz"]}
+ },
+ "changelog": [
+  {"version": "tibbiy-v1.0", "date": "2026-12-22", "note": "Topshiriqda berilgan 6 boshlang'ich toifa. Pilotdan keyin ta'riflar aniqlashtirildi, yangi toifa qo'shilmadi."}
+ ],
+ "pending_proposals": ["PATHOGEN", "BIO_SUBSTANCE"],
+ "proposals_file": "tagset_proposals.md",
+ "note": "Takliflar tasdiqlanmagan; ular hech bir yozuvga qo'llanmagan. Tasdiqlansa, versiya tibbiy-v1.1 ga ko'tariladi va barcha yozuvlar shu teg uchun qayta tekshiriladi."
+}
