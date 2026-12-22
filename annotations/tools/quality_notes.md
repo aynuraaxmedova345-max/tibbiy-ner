@@ -17,7 +17,7 @@ Xatolarning aksariyati chegara xatosi edi (teg to‘g‘ri, obyekt qisqa yoki uz
 
 1. **Manba statistikasi mos emas.** Topshiriqda 146 maqola va 99 995 so‘z deyilgan, biriktirilgan `tibbiy-korpus-100k.zip` (SHA-256 `41ff4ac2…bd1d3`) esa 184 maqola, `stats.json`/`README.md` bo‘yicha 100 017 so‘zdan iborat. Annotatsiya biriktirilgan fayl bo‘yicha bajarildi; boshqa versiya mo‘ljallangan bo‘lsa, qayta ishlash kerak. (`word_count` maydonlari yig‘indisi 100 017; boshqa tokenlash bilan so‘z soni biroz farq qilishi mumkin.)
 2. **Tegset takliflari tasdiqlanmagan:** PATHOGEN va BIO_SUBSTANCE (`tagset_proposals.md`). Ular tasdiqlanmaguncha qo‘zg‘atuvchilar va gormon ma’nosidagi `insulin` (51 uchrash) teglanmagan.
-3. **Tekshiruv ro‘yxati** (150 holat) inson ko‘rib chiqishini kutmoqda; ularning 113 tasi bir harfli sarlavha qisqartmalari (taxminiy teg qo‘yilgan).
+3. **Tekshiruv ro‘yxati** (150 holat) inson ko‘rib chiqishini kutmoqda; ularning 122 tasi bir harfli sarlavha qisqartmalari (taxminiy teg qo‘yilgan), 17 tasi insulin, 3 tasi adrenalin.
 4. **Umumiy so‘zlar siyosati** (`kasallik`, `infeksiya`, `terapiya`, `a’zo` teglanmaydi) va **fe’l shaklidagi belgilar** teglanmasligi — loyiha qarori; boshqa siyosat tanlansa, qayta ishlash kerak.
 5. **Ekspert tasdig‘i yo‘q.** Bu AI annotatsiyasi; oltin standart sifatida foydalanishdan oldin mustaqil ekspert tekshiruvi kerak.
 6. Avvalgi `tibbiy-ner` reposidagi 500 ming so‘zli korpus va avtomatik teglar manba yoki to‘g‘ri javob sifatida ishlatilmagan.
