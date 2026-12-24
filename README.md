@@ -1,5 +1,10 @@
 # O‘zbekcha tibbiyot korpusi
 
+## Gap darajasidagi NER korpusi
+
+**100 000 ta gap** ikki papkada saqlanadi. [Dastlabki qism](gaplar-ner) 21 599 ta gapdan  [qo‘shimcha qism](gaplar-qoshimcha) 78 401 ta gapdan iborat. Jami 195 985 ta avtomatik NER tegi bor. Teglar tibbiy-v1.0 sxemasidan olingan. [Birlashtirilgan statistika](gaplar-qoshimcha/stats.json).
+
+
 Manba [UZINFOCOM wikidata_articles_uz](https://huggingface.co/datasets/uzinfocom/wikidata_articles_uz/tree/1f8bb035335036301a45fec3872d2d67a3c900f6). Maqolalarning asl sarlavhasi va Vikipediya URL manzili har bir yozuvda saqlangan. Hugging Face kartasida litsenziya maydoni ko‘rsatilmagan. Asl sahifadagi litsenziya va mualliflik shartlarini [Vikipediya foydalanish shartlari](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) hamda maqola havolasi orqali tekshiring.
 
 ## Fayllar

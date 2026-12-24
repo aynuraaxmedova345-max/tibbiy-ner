@@ -1,0 +1,55 @@
+{
+  "tagset_version": "tibbiy-v1.0",
+  "new_sentences": 78401,
+  "new_documents": 180,
+  "new_words": 1561429,
+  "new_entities": 162787,
+  "new_label_counts": {
+    "ANATOMY": 87470,
+    "SYMPTOM": 18979,
+    "MEDICINE": 5814,
+    "DISEASE": 41254,
+    "PROCEDURE": 5478,
+    "TEST": 3792
+  },
+  "new_sentences_with_entities": 61043,
+  "ambiguous_spans": 708,
+  "existing_sentences": 21599,
+  "existing_entities": 33198,
+  "total_sentences": 100000,
+  "total_entities": 195985,
+  "total_label_counts": {
+    "MEDICINE": 8608,
+    "DISEASE": 54511,
+    "ANATOMY": 96986,
+    "SYMPTOM": 23192,
+    "PROCEDURE": 7605,
+    "TEST": 5083
+  },
+  "topic_counts": {
+    "umumiy_tibbiyot": 40967,
+    "nafas_olish": 4872,
+    "hazm_va_endokrinologiya": 9446,
+    "dori_va_davolash": 3110,
+    "yurak_qon_tomir": 9342,
+    "yuqumli_kasalliklar": 3875,
+    "onkologiya": 415,
+    "asab_va_ruhiy_salomatlik": 2022,
+    "jarrohlik_va_diagnostika": 3870,
+    "teri_kasalliklari": 482
+  },
+  "data_files": [
+    "asab_va_ruhiy_salomatlik-01.jsonl",
+    "dori_va_davolash-01.jsonl",
+    "hazm_va_endokrinologiya-01.jsonl",
+    "jarrohlik_va_diagnostika-01.jsonl",
+    "nafas_olish-01.jsonl",
+    "onkologiya-01.jsonl",
+    "teri_kasalliklari-01.jsonl",
+    "umumiy_tibbiyot-01.jsonl",
+    "umumiy_tibbiyot-02.jsonl",
+    "umumiy_tibbiyot-03.jsonl",
+    "yuqumli_kasalliklar-01.jsonl",
+    "yurak_qon_tomir-01.jsonl"
+  ]
+}

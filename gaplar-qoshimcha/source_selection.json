@@ -1,0 +1,77 @@
+{
+  "selected": 78401,
+  "documents": 180,
+  "original_sentences": 21599,
+  "theoretical_total": 100000,
+  "words": 1561429,
+  "topics": {
+    "umumiy_tibbiyot": 40967,
+    "nafas_olish": 4872,
+    "hazm_va_endokrinologiya": 9446,
+    "dori_va_davolash": 3110,
+    "yurak_qon_tomir": 9342,
+    "yuqumli_kasalliklar": 3875,
+    "onkologiya": 415,
+    "asab_va_ruhiy_salomatlik": 2022,
+    "jarrohlik_va_diagnostika": 3870,
+    "teri_kasalliklari": 482
+  },
+  "checked_shards_and_groups": [
+    [
+      107,
+      1
+    ],
+    [
+      106,
+      4
+    ],
+    [
+      93,
+      4
+    ],
+    [
+      97,
+      6
+    ],
+    [
+      103,
+      7
+    ],
+    [
+      107,
+      0
+    ],
+    [
+      101,
+      2
+    ],
+    [
+      104,
+      0
+    ],
+    [
+      99,
+      4
+    ],
+    [
+      98,
+      4
+    ]
+  ],
+  "failed": [],
+  "screening": {
+    "documents_scanned": 205,
+    "sentences_screened": 470240,
+    "no_medical_context": 324381,
+    "noise_or_identifier": 58335,
+    "quote_bullet_or_veterinary": 5630,
+    "duplicates": 3478,
+    "documents_excluded": 12
+  },
+  "validation": {
+    "unique_ids": 78401,
+    "duplicates_against_existing": 0,
+    "metadata_mismatches": 0,
+    "text_hash_mismatches": 0
+  }
+}
