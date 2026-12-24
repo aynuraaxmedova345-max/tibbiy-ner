@@ -1,0 +1,41 @@
+{
+  "target": 100000,
+  "sentences": 21599,
+  "words": 390430,
+  "documents": 2197,
+  "sentences_with_entities": 14438,
+  "label_counts": {
+    "MEDICINE": 2794,
+    "DISEASE": 13257,
+    "ANATOMY": 9516,
+    "SYMPTOM": 4213,
+    "PROCEDURE": 2127,
+    "TEST": 1291
+  },
+  "selection_tiers": {
+    "0": 12804,
+    "1": 5815,
+    "2": 2980
+  },
+  "candidate_counts": {
+    "0": 12919,
+    "1": 5849,
+    "2": 3023
+  },
+  "topics": {
+    "asab_va_ruhiy_salomatlik": 1901,
+    "dori_va_davolash": 2013,
+    "hazm_va_endokrinologiya": 2810,
+    "jarrohlik_va_diagnostika": 2357,
+    "nafas_olish": 684,
+    "onkologiya": 1380,
+    "teri_kasalliklari": 305,
+    "umumiy_tibbiyot": 2294,
+    "yuqumli_kasalliklar": 4931,
+    "yurak_qon_tomir": 2924
+  },
+  "entities": 33198,
+  "tagset_version": "tibbiy-v1.0",
+  "ambiguous_spans": 209,
+  "shortfall": 78401
+}
